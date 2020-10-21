@@ -14,17 +14,17 @@
 
 ### Describe min
 
-- it should return 2 when the two numbers are like [2 , 2]
-- it should return 1 when the numbers are like [2 , 1]
-- it should return -2 when the numbers are like [1 , -2]
-- it should return 0.1 when the numbers are like [0.1, 1.1]
+- it should return 2 when the two numbers are like (2 , 2)
+- it should return 1 when the numbers are like (2 , 1)
+- it should return -2 when the numbers are like (1 , -2)
+- it should return 0.1 when the numbers are like (0.1, 1.1)
 
 ### Describe max
 
-- it should return 4 when the numbers are like [4 , 4]
-- it should return 5.5 when the two numbers like [4.5, 5.5]
-- it should return -1 when the two numbers are like [-1 , -5]
-- it should return 8 when the numbers are like [1, 2, 8]
+- it should return 4 when the numbers are like (4 , 4)
+- it should return 5.5 when the two numbers like (4.5, 5.5)
+- it should return -1 when the two numbers are like (-1 , -5)
+- it should return 8 when the numbers are like (1, 2, 8)
 
 ### Describe head(array)
 
